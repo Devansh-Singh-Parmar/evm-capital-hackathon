@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(npm run *)",
+      "Bash(echo \"started pid $!\")",
+      "WebFetch(domain:ac92bfb8-1936-44d5-8944-bed74e4b93ec.claudeusercontent.com)",
+      "Bash(echo \"pid $!\")"
+    ]
+  }
+}
